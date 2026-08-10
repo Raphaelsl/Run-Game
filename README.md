@@ -2,8 +2,7 @@
 
 Run-Game is a 2D platformer prototype built in Unity. This project focuses on responsive game feel, core action mechanics, and clean software engineering architecture (such as the Strategy Pattern for modular power-ups).
 
-**Demo**
-*(Insert GIF or screenshot of the gameplay here)*
+
 
 ---
 
